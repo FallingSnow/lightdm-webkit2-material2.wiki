@@ -1,3 +1,6 @@
+## 0. Dependencies
+You must use [`lightdm`](https://wiki.archlinux.org/index.php/LightDM) as your session manager and [`lightdm-webkit2-greeter`](https://github.com/Antergos/lightdm-webkit2-greeter) as your greeter for lightdm.
+
 ## 1. Install the theme
 
 ### Arch Linux (and other Arch based distros like Manjaro, Antergos, and Chakra)
