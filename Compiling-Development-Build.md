@@ -1,30 +1,41 @@
-### Building lightdm-webkit2-material2
+# Building lightdm-webkit2-material2
 
-#### Dependencies
+## Dependencies
+Make sure you have the following installed on your system and accessible in your path before continuing.
 * [NodeJS](https://wiki.archlinux.org/index.php/Node.js)
 * [NPM](https://wiki.archlinux.org/index.php/Node.js#Node_Packaged_Modules)
 
-#### Build procedure
-1. Clone this repository.
+## Build procedure
+#### 1. Clone this repository.
   ```
   git clone https://github.com/FallingSnow/lightdm-webkit2-material2.git
   ```
 
-2. Change directories to the cloned repository.
+#### 2. Change directories to the cloned repository.
   ```
   cd lightdm-webkit2-material2
   ```
 
-3. Install dependencies.
+#### 3. Install dependencies.
   ```
   npm install
   ```
 
-4. Build theme.
-  ```
-  npm run build
-  ```
+#### 4. Build theme.
 
-This will result in both a build directory containing the theme and a `.tar.gz` in the root directory containing the theme.
+  You can either build the theme for usage in ligthdm-webkit2-greeter or run the theme in development mode on your web browser. Either
+
+  * **build the theme for usage with lightdm-webkit2-greeter**
+    ```
+    npm run build
+    ```
+    This will result in both a build directory containing the theme and a `.tar.gz` in the root directory containing the theme.
+
+  * **run the theme in developer mode**
+    ```
+    npm run dev
+    ```
+    Open your browser and navigate to [http://localhost:8080](http://localhost:8080).
+
 
 If you have trouble building the theme please open an issue.
