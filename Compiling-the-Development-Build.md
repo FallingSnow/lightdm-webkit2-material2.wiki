@@ -29,7 +29,7 @@ Make sure you have the following installed on your system and accessible in your
     ```
     npm run build
     ```
-    This will result in both a build directory containing the theme and a `.tar.gz` in the root directory containing the theme.
+    This will result in a build directory containing the theme.
 
   * **run the theme in developer mode**
     ```
@@ -37,5 +37,10 @@ Make sure you have the following installed on your system and accessible in your
     ```
     Open your browser and navigate to [http://localhost:8080](http://localhost:8080).
 
+#### 5. Package (Optional)
+   ```
+   npm run pack
+   ```
+   This creates a `.tar.gz` in the root directory containing the theme. It basically tars the build directory and compresses it.
 
 If you have trouble building the theme please open an issue.
